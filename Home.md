@@ -1,5 +1,17 @@
 # Welcome to the frontend wiki!
-
-## Main links
-- [Full wiki of project](https://github.com/Team-Alexander/helloworld/wiki)
-- [FrontEnd wiki](https://github.com/Team-Alexander/helloworld/wiki/FrontEnd)
+* [Home page](https://github.com/Team-Alexander/helloworld/wiki)
+* [About-Uptalent](https://github.com/Team-Alexander/helloworld/wiki/About-Uptalent)
+    * [Some information about project,for what,etc?](https://github.com/Team-Alexander/helloworld/wiki/About-Uptalent#some-information-about-project-for-what-etc)
+* [Branching-Strategy](https://github.com/Team-Alexander/helloworld/wiki/Branching-Strategy)
+    * [Chosen strategy - Git flow](https://github.com/Team-Alexander/helloworld/wiki/Branching-Strategy#chosen-strategy---git-flow)
+      * [Working-process](https://github.com/Team-Alexander/helloworld/wiki/Branching-Strategy#working-process)
+      * [Useful links about branch](https://github.com/Team-Alexander/helloworld/wiki/Branching-Strategy#useful-links-about-branch)
+* [BackEnd part](https://github.com/Team-Alexander/helloworld/wiki/BackEnd)
+* [FrontEnd part](https://github.com/Team-Alexander/helloworld/wiki/FrontEnd)
+    * [Required libraries](https://github.com/Team-Alexander/helloworld/wiki/FrontEnd#required-libraries)
+    * [Code styling](https://github.com/Team-Alexander/helloworld/wiki/FrontEnd#code-styling)
+    * [Related links](https://github.com/Team-Alexander/helloworld/wiki/FrontEnd#related-links)
+* [QA part](https://github.com/Team-Alexander/helloworld/wiki/QA)
+    * [Tools](https://github.com/Team-Alexander/helloworld/wiki/QA#tools)
+    * [Documentation](https://github.com/Team-Alexander/helloworld/wiki/QA#documentation)
+    * [Definition-of-done](https://github.com/Team-Alexander/helloworld/wiki/QA#definition-of-done)
